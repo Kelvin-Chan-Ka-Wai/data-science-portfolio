@@ -9,7 +9,7 @@ tables into reproducible analyses and explain what the results do and do not sup
 
 [Semester project](semester-project/) · [Earlier coursework](earlier-work/) ·
 [Individual code and notebooks](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project) ·
-[Semester reflection](semester-project/reflection/) · [Earlier reflection](REFLECTION.html) ·
+[Semester reflection](https://kelvin-chan-ka-wai.github.io/data-science-portfolio/semester-project/reflection/) · [Earlier reflection](REFLECTION.html) ·
 [Course assignments](https://github.com/Kelvin-Chan-Ka-Wai/CISC7204-mc649337-2026GitHub) ·
 [GitHub profile](https://github.com/Kelvin-Chan-Ka-Wai)
 
