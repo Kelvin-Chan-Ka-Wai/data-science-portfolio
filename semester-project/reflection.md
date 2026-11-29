@@ -31,16 +31,4 @@ My next step is to define what is known when a reservation is made and test a fi
 rule at a different property in a later period. I would track calibration, alert workload
 and whether staff actions actually reduce empty rooms before recommending deployment.
 
-## Rubric Evidence
 
-| Criterion | Evidence |
-|---|---|
-| Project organisation (15) | Separate earlier and semester project areas; the report points to pinned original code, notebooks and the aggregate follow-up |
-| README and reproducibility (25) | [Report](../) documents the question, data sources and usage, method, limitations, dependencies and rerun commands |
-| Analysis and visualisations (20) | Three labelled figures, the cost scenario table and the matched-split result table |
-| Portfolio content and presentation (15) | [Homepage](../../) introduces my skills; the report states the title, question, findings, links and status |
-| Pages deployment and testing (15) | Browser report, three figures, downloadable results and [peer-feedback changes](../review/) |
-| Submission and responsible sharing (10) | Two URLs and this reflection; only aggregate follow-up outputs are published here. Moodle registration is a separate step. |
-
-OpenAI Codex assisted with the follow-up script and documentation. The feedback in the
-review log is attributed to Liu Haixiang as supplied by the portfolio author.
