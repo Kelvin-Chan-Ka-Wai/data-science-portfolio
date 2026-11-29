@@ -7,7 +7,11 @@ title: CHAN KA WAI - Data Science Portfolio
 I am a University of Macau data science student in CISC7204. I use Python to turn raw
 tables into reproducible analyses and explain what the results do and do not support.
 
-[GitHub profile](https://github.com/Kelvin-Chan-Ka-Wai) | [Reflection and submission links](REFLECTION.html)
+[Semester project](semester-project/) · [Earlier coursework](earlier-work/) ·
+[Individual code and notebooks](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project) ·
+[Reflection](REFLECTION.html) ·
+[Course assignments](https://github.com/Kelvin-Chan-Ka-Wai/CISC7204-mc649337-2026GitHub) ·
+[GitHub profile](https://github.com/Kelvin-Chan-Ka-Wai)
 
 ## Technical Skills
 
