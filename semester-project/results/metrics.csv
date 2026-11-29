@@ -1,0 +1,4 @@
+experiment,threshold,bookings,true_negatives,false_positives,false_negatives,true_positives,precision,recall,f1,roc_auc
+full_A_holdout,0.47,7254,4262,616,415,1961,0.7610,0.8253,0.7918,0.9289
+reduced_A_holdout,0.43,7255,3070,1808,548,1829,0.5029,0.7695,0.6082,0.7946
+external_B,0.43,119390,41275,33891,13038,31186,0.4792,0.7052,0.5706,0.6759

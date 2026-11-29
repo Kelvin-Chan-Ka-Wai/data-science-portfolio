@@ -1,25 +1,27 @@
-# data-science-portfolio
+# Data Science Portfolio
 
-My data science portfolio, published with GitHub Pages:
+CHAN KA WAI | CISC7204 Data Science and Data Visualization, University of Macau
 
-**https://kelvin-chan-ka-wai.github.io/data-science-portfolio/**
+**[Live portfolio](https://kelvin-chan-ka-wai.github.io/data-science-portfolio/)**
 
-The site is a single `index.md` page (name, introduction, technical skills, project showcase with
-all three visualisations, findings, limitation, links and status) plus the `assets/` images.
-GitHub Pages serves it from the `main` branch, root folder.
+| Location | Contents |
+|---|---|
+| [`earlier-work/`](earlier-work/) | Visual analytics questions, methods, data permissions, reproduction steps, and the three original PNGs in `figures/` |
+| [`semester-project/`](semester-project/) | Hotel cancellation question, contribution, methods, two figures, findings, limitations and pinned reproduction instructions |
+| [`semester-project/results/metrics.csv`](semester-project/results/metrics.csv) | Three aggregate rows from the frozen team evaluation: main holdout, reduced holdout and external test |
+| [`docs/REFLECTION.md`](docs/REFLECTION.md) | Both submission URLs, the approximately 200-word reflection, sharing notes and evidence mapped to the six criteria |
+| [`docs/REVIEW.md`](docs/REVIEW.md) | Review status and traceable improvements |
+| [`index.md`](index.md), [`_config.yml`](_config.yml) | Portfolio homepage and GitHub Pages configuration (published from `main`, repository root) |
 
-- `REFLECTION.md` - the submitted reflection (about 200 words), the feedback-to-commit table and
-  the responsible-sharing check.
-- `REVIEW.md` - the peer review the portfolio responds to, so the feedback can be read in full.
+The runnable analysis files remain in the
+[individual analysis repository](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project)
+and the [pinned Team 04 archive](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/tree/7946a263891c786f1602ded5d619c06ba6a1d037).
+Each project folder describes which inputs, notebooks, dependencies and commands to use.
+This portfolio does not copy raw booking or athlete-level data, course-only screenshots, or
+meeting records. The hotel metrics are team results, and the case study identifies my role.
 
-The showcased project lives in
-[data-science-project](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project).
+## Pages Checks
 
-Author: CHAN KA WAI (mc649337), CISC7204 Data Science and Data Visualization, University of Macau.
-
-## Verification log
-
-- 2026-11-05: the live page, its images and every outbound link were checked again after the
-  review fixes - 15 links, all resolve (the theme's favicon is the only 404).
-- 2026-11-05: the two showcase repositories were re-checked against the six grading criteria;
-  dataset sources and permissions are recorded in both READMEs.
+After the Pages build completes, open the homepage, both project pages and the reflection.
+Check the five figures, the results CSV, and the links to the two analysis repositories.
+On the hotel project page, compare the two captions with the pinned source CSVs.

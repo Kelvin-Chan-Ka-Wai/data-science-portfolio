@@ -1,4 +1,9 @@
 theme: jekyll-theme-cayman
 title: CHAN KA WAI - Data Science Portfolio
-description: CISC7204 data science portfolio - Bokeh visualisations of population, car prices and Olympic data
+description: CISC7204 portfolio - hotel cancellation prediction and earlier visual analytics
 show_downloads: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

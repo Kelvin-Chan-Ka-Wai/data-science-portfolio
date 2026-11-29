@@ -1,7 +1,15 @@
-# Reflection and submission
+---
+title: Reflection and Submission
+permalink: /REFLECTION.html
+---
 
-**Live portfolio:** https://kelvin-chan-ka-wai.github.io/data-science-portfolio/
-**Project repository:** https://github.com/Kelvin-Chan-Ka-Wai/data-science-project
+# Reflection and Submission
+
+[Portfolio home](./) | [Review and response](REVIEW.html)
+
+- **Live portfolio:** [GitHub Pages](https://kelvin-chan-ka-wai.github.io/data-science-portfolio/)
+- **Individual project repository:** [data-science-project](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project)
+- **Semester project source:** [Team 04 archive](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/tree/7946a263891c786f1602ded5d619c06ba6a1d037)
 
 ## Reflection (~200 words)
 
@@ -9,9 +17,9 @@ My portfolio demonstrates two skills: using Python to make results reproducible 
 what those results mean to someone who did not run the analysis. In my visual analytics work, I
 used pandas and Bokeh to compare changes in population density, show why the median helps
 explain a skewed car-price distribution, and explore the relationship between Olympic delegation
-size and athlete medal credits. The Olympic notebook can now run from country totals rather
-than names or birth dates. The notebooks, dependencies and figure generation are documented in
-my project repository.
+size and athlete medal credits. The portfolio shows country-level results, without republishing
+individual records. The notebooks, dependencies and figure generation are documented in my
+project repository.
 
 On the hotel cancellation semester project, I was Team 04's scribe and reporter. I documented
 decisions, worked on the presentation narrative and edited the video. Tracing each reported
@@ -57,23 +65,24 @@ correlation includes an uncertainty range rather than being reported on its own.
 
 | Criterion | Evidence in the current artefacts |
 |---|---|
-| Repository and organisation (15) | Named folders for data, figures, notebooks and scripts; descriptive commit history |
-| README and reproducibility (25) | Questions, sources/permissions, methods, findings, limitation, pins and tested run commands |
-| Analysis and visualisations (20) | Three labelled figures supporting the reported findings, with a specific limitation |
-| Portfolio content and presentation (15) | Introduction, skills, title, question, figures, findings, repo link and completed status |
-| Pages deployment and testing (15) | Live Pages site with supporting figures; review and related commits recorded in `REVIEW.md`. An independently confirmed classmate review is still required. |
+| Repository and organisation (15) | Separate project and documentation folders; runnable files indexed in the analysis repositories |
+| README and reproducibility (25) | Each project documents sources, usage, methods, findings, limitations, dependencies and run commands |
+| Analysis and visualisations (20) | Three labelled earlier figures and two hotel figures with an interpretation and limitations |
+| Portfolio content and presentation (15) | Homepage introduces skills and shows both projects; detail pages link code and state completion status |
+| Pages deployment and testing (15) | Public Pages site with supporting figures; progress documented in the [review log](REVIEW.html). Classmate review has not been independently confirmed. |
 | Submission and responsible sharing (10) | Both URLs, reflections, review note and a specific data-sharing statement |
 
 ## Responsible sharing check
 
-- Dataset sources and permissions are documented in the project repository. The current version
-  uses country-level Olympic totals and does not include the athlete-level file or notebook output.
-  Both are still present in historical commits; Git history was not rewritten.
-- The portfolio links to the Team 04 archive for the hotel project; it does not upload its raw data.
+- This portfolio shows only country-level Olympic results. The separate analysis repository has
+  contained athlete-level public sports records; its data notes explain the upstream licence
+  uncertainty. This portfolio update does not change that repository or rewrite history.
+- The hotel page shows aggregate metrics and links to Team 04's archive; no booking-level data or
+  course-only artefacts were added here.
 
 ## Declaration of AI usage
 
 The original portfolio used DeepSeek-V4.1-Flash for planning the page structure, checking
 captions and drafting the review response. The November update used OpenAI Codex for a rubric
-audit, the aggregate-only notebook update and verification, and drafting the portfolio and
-submission text. Neither tool is a classmate reviewer.
+audit, the portfolio reorganisation and verification, and drafting the portfolio and submission
+text. Neither tool is a classmate reviewer.
