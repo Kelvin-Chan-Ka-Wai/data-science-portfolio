@@ -5,10 +5,16 @@ permalink: /semester-project/
 
 # Hotel Booking Cancellation Prediction
 
-[Portfolio home](../) | [Team 04 source and notebooks](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/tree/7946a263891c786f1602ded5d619c06ba6a1d037)
+[Portfolio home](../)
 
 **Status:** Completed, CISC7204 Class D, Team 04. **Question:** Can booking characteristics
 rank cancellation risk, and how well does a model trained on one dataset transfer to another?
+
+| Project link | What you can inspect |
+|---|---|
+| [Live semester-project showcase](https://kelvin-chan-ka-wai.github.io/data-science-portfolio/semester-project/) | Findings, two labelled figures and the scope of my contribution |
+| [Semester-project folder on GitHub](https://github.com/Kelvin-Chan-Ka-Wai/data-science-portfolio/tree/main/semester-project) | Case-study source and the three-row aggregate results CSV |
+| [Team 04 source and notebooks](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/tree/7946a263891c786f1602ded5d619c06ba6a1d037) | Pinned team archive with run instructions, protocol and full evaluation outputs |
 
 **My contribution:** As team scribe and presenter, I was responsible for meeting minutes,
 the decision log, the final deck and presenting the results. I explained how the model's
@@ -76,3 +82,7 @@ python run_notebook.py
 `HOTEL_RESUME_RUN= python run_notebook.py` in its README. The two CSVs above support a quick
 check without replaying. [`results/metrics.csv`](results/metrics.csv) is this portfolio's
 three-row excerpt of the headline counts and scores, rounded to four decimal places.
+
+**Result checks:** Each excerpt row matches its named source row. The four confusion counts
+sum to the stated sample size for each split, and dividing true positives by all flagged
+bookings reproduces the reported precision.
