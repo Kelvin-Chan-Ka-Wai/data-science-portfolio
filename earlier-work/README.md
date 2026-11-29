@@ -5,7 +5,8 @@ permalink: /earlier-work/
 
 # Visual Analytics of Population, Car Prices and Olympic Performance
 
-[Portfolio home](../) | [Notebooks, scripts and dependencies](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project)
+[Portfolio home](../) | [Earlier reflection](../REFLECTION.html) | [Earlier review](../REVIEW.html) |
+[Notebooks, scripts and dependencies](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project)
 
 **Status:** Completed, October 2026 coursework. **Question:** Can interactive Bokeh charts
 show what three public datasets tell us about convergence, price skew and medal efficiency?

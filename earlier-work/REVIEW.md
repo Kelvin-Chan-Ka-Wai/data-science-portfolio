@@ -1,9 +1,9 @@
 ---
-title: Review and Response
+title: Earlier Coursework Review
 permalink: /REVIEW.html
 ---
 
-# Review and Response
+# Earlier Coursework Review
 
 [Portfolio home](./) | [Reflection](REFLECTION.html)
 
@@ -16,7 +16,6 @@ the classmate review required by the course checklist.
 | Improvement | Commit |
 |---|---|
 | State the purpose clearly and show all three original charts | [`b33f24f`](https://github.com/Kelvin-Chan-Ka-Wai/data-science-portfolio/commit/b33f24fc8a168e8deb07165574def5612ce11d9c) |
-| Show the hotel alert counts alongside precision and link both results to the frozen evaluation tables | `146ea5a14417e5863089028b6c0a85ac9d965a10` |
 
 No classmate review is recorded here. A peer-reviewed improvement should identify the actual
 feedback, the change made in response and the commit that implements it.

@@ -1,0 +1,13 @@
+miss_cost_per_false_alert_cost,rule,threshold,n,alerts,false_alerts,misses,cost_units_per_100
+1,OOF cost minimum,0.5,7254,2491,569,454,14.1026
+1,Frozen F1,0.47,7254,2577,616,415,14.2128
+1,Alert none,none,7254,0,0,2376,32.7543
+1,Alert all,all,7254,7254,4878,0,67.2457
+3,OOF cost minimum,0.35,7254,2953,877,300,24.4968
+3,Frozen F1,0.47,7254,2577,616,415,25.6548
+3,Alert none,none,7254,0,0,2376,98.263
+3,Alert all,all,7254,7254,4878,0,67.2457
+10,OOF cost minimum,0.13,7254,4575,2255,56,38.8062
+10,Frozen F1,0.47,7254,2577,616,415,65.7017
+10,Alert none,none,7254,0,0,2376,327.5434
+10,Alert all,all,7254,7254,4878,0,67.2457

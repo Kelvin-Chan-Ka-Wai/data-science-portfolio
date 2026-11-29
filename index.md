@@ -9,7 +9,7 @@ tables into reproducible analyses and explain what the results do and do not sup
 
 [Semester project](semester-project/) · [Earlier coursework](earlier-work/) ·
 [Individual code and notebooks](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project) ·
-[Reflection](REFLECTION.html) ·
+[Semester reflection](semester-project/reflection/) · [Earlier reflection](REFLECTION.html) ·
 [Course assignments](https://github.com/Kelvin-Chan-Ka-Wai/CISC7204-mc649337-2026GitHub) ·
 [GitHub profile](https://github.com/Kelvin-Chan-Ka-Wai)
 
@@ -31,7 +31,7 @@ The full-feature forest achieved F1 **0.7918** on the main holdout. In a separat
 nine-feature forest, ROC-AUC fell from **0.7946** internally to **0.6759** externally. The
 transfer result does not establish that the model is ready to use at booking time.
 
-[Read the case study and reproduction guide](semester-project/) |
+[Read the report and see all three figures](semester-project/) |
 [Team 04 code and notebooks](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/tree/7946a263891c786f1602ded5d619c06ba6a1d037)
 
 ![Internal and external performance for the nine-feature forest](https://raw.githubusercontent.com/liuhaixiang-um/cisc7204-Class_D-Team_04/7946a263891c786f1602ded5d619c06ba6a1d037/figures/06_internal_vs_external.png)

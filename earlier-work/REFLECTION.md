@@ -1,15 +1,14 @@
 ---
-title: Reflection and Submission
+title: Earlier Coursework Reflection
 permalink: /REFLECTION.html
 ---
 
-# Reflection and Submission
+# Earlier Coursework Reflection
 
-[Portfolio home](./) | [Review and response](REVIEW.html)
+[Portfolio home](./) | [Visual analytics](earlier-work/) | [Earlier review](REVIEW.html)
 
 - **Live portfolio:** [GitHub Pages](https://kelvin-chan-ka-wai.github.io/data-science-portfolio/)
 - **Individual project repository:** [data-science-project](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project)
-- **Semester project source:** [Team 04 archive](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/tree/7946a263891c786f1602ded5d619c06ba6a1d037)
 
 ## Reflection (~200 words)
 
@@ -21,15 +20,16 @@ size and athlete medal credits. The portfolio shows country-level results, witho
 individual records. The notebooks, dependencies and figure generation are documented in my
 project repository.
 
-On the hotel cancellation semester project, I was Team 04's scribe and reporter. I documented
-decisions, worked on the presentation narrative and edited the video. Tracing each reported
-number to a fixed run helped me explain why the forest's strong holdout score does not establish
-that it will work at a new property. The nine-feature transfer test made that limitation visible:
-ROC-AUC dropped from 0.795 internally to 0.676 externally.
+Each chart forced me to distinguish a useful summary from what the source can actually support.
+The population comparison describes two national averages, not changes within each country.
+The car-price chart puts the median beside the manufacturer means because a few luxury
+brands can make the mean a poor description of a typical car. For the Olympic chart, I
+distinguish athlete medal credits from official medal-event totals so that team sports are
+not mistaken for multiple medal events.
 
-My next improvement would be to define which fields are known at booking time and evaluate a
-fixed alert rule on a later period at a new property. I would compare its calibration, recall
-and alert workload against a simple baseline before recommending any intervention.
+My next step is to report uncertainty for the Olympic association. I would fit a simple
+regression, inspect influential delegations, and compare the result with and without the
+largest delegations before treating the observed correlation as a stable pattern.
 
 ## Feedback received and the commit that addresses it
 
@@ -61,28 +61,14 @@ correlation includes an uncertainty range rather than being reported on its own.
 
 *(101 words)*
 
-## Review against the six grading criteria
-
-| Criterion | Evidence in the current artefacts |
-|---|---|
-| Repository and organisation (15) | Separate project and documentation folders; runnable files indexed in the analysis repositories |
-| README and reproducibility (25) | Each project documents sources, usage, methods, findings, limitations, dependencies and run commands |
-| Analysis and visualisations (20) | Three labelled earlier figures and two hotel figures with an interpretation and limitations |
-| Portfolio content and presentation (15) | Homepage introduces skills and shows both projects; detail pages link code and state completion status |
-| Pages deployment and testing (15) | Public Pages site with supporting figures; progress documented in the [review log](REVIEW.html). Classmate review has not been independently confirmed. |
-| Submission and responsible sharing (10) | Both URLs, reflections, review note and a specific data-sharing statement |
-
 ## Responsible sharing check
 
 - This portfolio shows only country-level Olympic results. The separate analysis repository has
   contained athlete-level public sports records; its data notes explain the upstream licence
   uncertainty. This portfolio update does not change that repository or rewrite history.
-- The hotel page shows aggregate metrics and links to Team 04's archive; no booking-level data or
-  course-only artefacts were added here.
 
 ## Declaration of AI usage
 
 The original portfolio used DeepSeek-V4.1-Flash for planning the page structure, checking
-captions and drafting the review response. The November update used OpenAI Codex for a rubric
-audit, the portfolio reorganisation and verification, and drafting the portfolio and submission
-text. Neither tool is a classmate reviewer.
+captions and drafting the earlier review response. OpenAI Codex helped reorganise this
+earlier coursework. Neither tool is a classmate reviewer.

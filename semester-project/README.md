@@ -5,16 +5,17 @@ permalink: /semester-project/
 
 # Hotel Booking Cancellation Prediction
 
-[Portfolio home](../)
+[Portfolio home](../) | [Semester reflection](reflection/) | [Peer review and response](review/)
 
 **Status:** Completed, CISC7204 Class D, Team 04. **Question:** Can booking characteristics
 rank cancellation risk, and how well does a model trained on one dataset transfer to another?
 
 | Project link | What you can inspect |
 |---|---|
-| [Live semester-project showcase](https://kelvin-chan-ka-wai.github.io/data-science-portfolio/semester-project/) | Findings, two labelled figures and the scope of my contribution |
-| [Semester-project folder on GitHub](https://github.com/Kelvin-Chan-Ka-Wai/data-science-portfolio/tree/main/semester-project) | Case-study source and the three-row aggregate results CSV |
+| [Live semester-project showcase](https://kelvin-chan-ka-wai.github.io/data-science-portfolio/semester-project/) | Browser report with three figures, findings and the scope of my contribution |
+| [Semester-project folder on GitHub](https://github.com/Kelvin-Chan-Ka-Wai/data-science-portfolio/tree/main/semester-project) | Case-study source, reflection, review and aggregate results |
 | [Team 04 source and notebooks](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/tree/7946a263891c786f1602ded5d619c06ba6a1d037) | Pinned team archive with run instructions, protocol and full evaluation outputs |
+| [Frozen notebook on GitHub](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/blob/7946a263891c786f1602ded5d619c06ba6a1d037/notebooks/01_project_rerun.ipynb) | The team's original executed notebook, kept separate from the browser report |
 
 **My contribution:** As team scribe and presenter, I was responsible for meeting minutes,
 the decision log, the final deck and presenting the results. I explained how the model's
@@ -56,10 +57,53 @@ See the `Forest` / `OOF_tuned` row in the
 The [transfer CSV](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/blob/7946a263891c786f1602ded5d619c06ba6a1d037/outputs/20261110T034047Z_full_seed42/external_metrics_python_check.csv)
 contains both rows. This is a separate fit and split from Figure 1.
 
+### Thresholds and Business Trade-offs
+
+![Three cost curves for missed cancellations costing one, three, or ten times a false alert; selected thresholds decrease from 0.50 to 0.35 to 0.13](results/threshold-cost.png)
+
+**Figure 3. Illustrative alert cost.** The cost per 100 bookings is `100 × (FP + ratio × FN) / n`.
+One unit is the incremental cost of an unnecessary alert, such as an extra review or an
+overbooking penalty if an alert triggers an extra sale. The ratio expresses the incremental
+loss from missing an avoidable empty room, after allowing for what an alert can realistically
+recover. These are scenarios, not prices or measured savings. Panels use different y-axis scales.
+
+Thresholds were selected on the frozen development out-of-fold predictions, then scored on the
+same 7,254 holdout bookings as Figure 1. The holdout curves show sensitivity; their minima were
+not used to pick the thresholds. At ratio 3, lowering the alert threshold from 0.47 to 0.35
+would flag **376 more bookings**, catch **115 more cancellations**, and generate **261 more false
+alerts**. Estimated cost falls from **25.65 to 24.50 units per 100 bookings**.
+
+| Miss cost / false alert cost | Selected threshold | Holdout alerts | Cost / 100 | Cost / 100 at 0.47 |
+|---:|---:|---:|---:|---:|
+| 1× | 0.50 | 2,491 | 14.10 | 14.21 |
+| 3× | 0.35 | 2,953 | 24.50 | 25.65 |
+| 10× | 0.13 | 4,575 | 38.81 | 65.70 |
+
+[Download the counts and the alert-all and alert-none comparisons](results/threshold-cost.csv).
+
+### Matched-Split Feature Ablation
+
+The original reduced fit and full fit use different group definitions and splits. This new
+test keeps the **same 7,254 original main holdout rows** for both fits. It excludes 5,762
+development rows with nine-feature profiles also seen in the holdout, leaving the same
+**23,259 development rows** for both. The two forests use identical hyperparameters and
+the pre-existing threshold of 0.47. No holdout tuning was done.
+
+| Feature set | ROC-AUC | Average precision | F1 at 0.47 |
+|---|---:|---:|---:|
+| 22 full features | 0.9276 | 0.8842 | 0.7849 |
+| 9 shared features | 0.7967 | 0.6619 | 0.6287 |
+
+The **0.1309 ROC-AUC gap** is no longer confounded by different test cases or different
+training membership. This fixed-parameter retrospective check does not estimate how well a
+separately tuned nine-feature model would perform. The shared purging rule also changes the
+training distribution compared with the original full run. [Download the ablation metrics](results/matched-ablation.csv).
+
 **Limitations:** The datasets differ in field definitions, cancellation labels and when
 predictors were recorded. The model may not have the same inputs at booking time. The
 external result is a stress test, not a deployment guarantee or a causal finding. A decision
-threshold should also account for staff capacity and the cost of intervening unnecessarily.
+threshold should also account for staff capacity, actual room revenue and penalties, the
+probability an intervention is effective, and the cost of acting on correct alerts.
 
 ## Reproduce the Analysis
 

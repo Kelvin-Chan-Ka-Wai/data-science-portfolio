@@ -1,0 +1,3 @@
+features,feature_count,development_n,holdout_n,purged_development_rows,reduced_signature_overlap_after_purge,threshold,roc_auc,average_precision,brier,f1,alerts,false_alerts,misses
+full,22,23259,7254,5762,0,0.470000,0.927587,0.884204,0.102375,0.784909,2501,587,462
+reduced,9,23259,7254,5762,0,0.470000,0.796670,0.661869,0.175199,0.628684,2714,1114,776
