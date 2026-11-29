@@ -14,7 +14,36 @@ labels, stated units, honest limitations, and a README that lets someone else ru
 
 [GitHub profile](https://github.com/Kelvin-Chan-Ka-Wai) ·
 [Project repository](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project) ·
-[Course repository](https://github.com/Kelvin-Chan-Ka-Wai/CISC7204-mc649337-2026GitHub)
+[Semester project](#semester-project-hotel-booking-cancellation)
+
+## Semester Project: Hotel Booking Cancellation
+
+**Research question.** Can booking and guest characteristics rank cancellation risk, and how
+well does a model trained on one hotel booking dataset transfer to another?
+
+**Method and findings.** Team 04 compared logistic regression, a decision tree and a random
+forest. Grouped splits kept bookings with the same predictor values together. The forest's
+threshold (0.47) was selected using development predictions. On the untouched 7,254-booking
+holdout, it achieved **F1 0.792** and **ROC-AUC 0.929**. In the separate nine-feature transfer
+test, ROC-AUC dropped from **0.795 internally to 0.676 externally**.
+
+![Grouped holdout model comparison for hotel booking cancellations](https://raw.githubusercontent.com/liuhaixiang-um/cisc7204-Class_D-Team_04/7946a263891c786f1602ded5d619c06ba6a1d037/figures/02_holdout_model_comparison.png)
+
+![Nine-feature internal versus external model performance on hotel bookings](https://raw.githubusercontent.com/liuhaixiang-um/cisc7204-Class_D-Team_04/7946a263891c786f1602ded5d619c06ba6a1d037/figures/06_internal_vs_external.png)
+
+**My contribution.** I was the team scribe and reporter: I recorded meeting decisions and
+actions, edited the video, and was assigned to deliver the seven-minute presentation. My
+final story follows one fixed run from the archived predictions and workbook to the metrics
+and figures, without mixing them with an earlier deck.
+
+**Limitation.** The external datasets do not use identical definitions or capture all fields
+at the same decision point. The transfer result is a stress test, not a deployment guarantee
+or evidence about what causes cancellations.
+
+**Status:** analysis and presentation materials completed. See the
+[Team 04 project archive](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/tree/7946a263891c786f1602ded5d619c06ba6a1d037)
+for the two dataset sources, locked requirements, reproduction instructions and saved results.
+These are team results; this portfolio does not republish the raw bookings.
 
 ## Technical skills
 
@@ -39,8 +68,8 @@ skew, and medal efficiency?
 **Findings.** Three results, each carried by one figure: German and Swiss population density
 converged between 1961 and 2015 (the gap falls from 72.7 to 23.9 people per square kilometre);
 mean car price differs by a factor of 5.8 across manufacturers and the distribution is skewed,
-so the median is the honest comparator; and Olympic medal totals track the size of the
-delegation (r = 0.87), which makes medals-per-athlete the fairer efficiency measure.
+so the median provides a useful reference; and Olympic athlete medal credits track the size
+of the delegation (r = 0.87), although the credits are not official medal-event totals.
 
 **Status: completed** (course project, October 2026). **Repository:**
 [data-science-project](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project) — three
@@ -69,9 +98,9 @@ median is the more honest summary of "a typical car" here.
 ![Scatter of total medals against athletes sent at Rio 2016 for 207 countries, with a Pearson correlation of 0.87 and Jamaica, Serbia and the USA labelled](assets/olympics_medals_vs_athletes.png)
 
 Medal totals correlate strongly with delegation size at Rio 2016 (**Pearson r = 0.87, n = 207
-countries**): the USA sent 567 athletes and won 264 medals. Among countries with at least 20
-athletes, **Jamaica** (57 athletes → 30 medals, 0.53 per athlete) and **Serbia** (103 → 53, 0.51)
-converted their athletes into medals more efficiently than the USA (0.47).
+countries**): the USA sent 567 athletes and recorded 264 athlete medal credits. Among countries
+with at least 20 athletes, **Jamaica** (57 athletes, 30 credits, 0.53 per athlete) and **Serbia**
+(103, 53, 0.51) had higher credits per athlete than the USA (0.47).
 
 #### Limitation
 
@@ -91,10 +120,11 @@ python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\act
 pip install -r requirements.txt
 jupyter lab notebooks/          # or, headless:
 jupyter nbconvert --to notebook --execute --inplace notebooks/01_population_density.ipynb
-python scripts/make_figures.py  # regenerate every figure on this page
+python scripts/make_figures.py --html-only  # regenerate the three Bokeh figures as interactive HTML
 ```
 
-The datasets are committed under `data/`, so no download step is needed. Versions are pinned;
+The visual analytics inputs are committed under `data/`, including country-level Olympic totals,
+so no download step is needed. Versions are pinned;
 the repository also has a GitHub Actions workflow that re-runs all three notebooks on every push.
 
 ## What I am working on next
@@ -106,8 +136,6 @@ the repository also has a GitHub Actions workflow that re-runs all three noteboo
 
 ---
 
-*Built with Jupyter, Bokeh and GitHub Pages. Datasets: World Bank WDI (CC BY 4.0), UCI Machine
-Learning Repository (CC BY 4.0), [Rio 2016 Olympic athlete statistics](https://github.com/flother/rio2016) (public source; see repository data notes for redistribution scope). No passwords, API
-keys, personal contact details or restricted datasets appear on this site or in either
-repository. The Olympic source contains public individual athlete records (including names and
-birth dates); the published analysis aggregates those records by country.*
+*Built with Jupyter, Bokeh and GitHub Pages. See the
+[dataset and sharing notes](https://github.com/Kelvin-Chan-Ka-Wai/data-science-project/blob/main/data/README.md)
+for the visual analytics inputs and the scope of the current privacy change.*
