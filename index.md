@@ -27,9 +27,23 @@ threshold (0.47) was selected using development predictions. On the untouched 7,
 holdout, it achieved **F1 0.792** and **ROC-AUC 0.929**. In the separate nine-feature transfer
 test, ROC-AUC dropped from **0.795 internally to 0.676 externally**.
 
+**What a flag meant.** At 0.47 the forest flagged 2,577 of 7,254 holdout bookings. Of the
+flagged bookings, **1,961 canceled (76.1% precision)** and 616 did not. The model missed another
+415 cancellations. The threshold maximized development F1; an operating threshold would also
+need intervention costs and staff capacity.
+
 ![Grouped holdout model comparison for hotel booking cancellations](https://raw.githubusercontent.com/liuhaixiang-um/cisc7204-Class_D-Team_04/7946a263891c786f1602ded5d619c06ba6a1d037/figures/02_holdout_model_comparison.png)
 
+**Figure 1. Main holdout.** The full-feature forest's headline result is the `Forest`,
+`OOF_tuned` row at threshold `0.47` in the
+[main holdout metrics](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/blob/7946a263891c786f1602ded5d619c06ba6a1d037/outputs/20261110T034047Z_full_seed42/main_metrics_python_check.csv).
+
 ![Nine-feature internal versus external model performance on hotel bookings](https://raw.githubusercontent.com/liuhaixiang-um/cisc7204-Class_D-Team_04/7946a263891c786f1602ded5d619c06ba6a1d037/figures/06_internal_vs_external.png)
+
+**Figure 2. Transfer test.** The same nine-feature forest and threshold `0.43` were applied to
+7,255 internal holdout bookings and 119,390 external bookings. Compare the two rows in the
+[transfer-test metrics](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/blob/7946a263891c786f1602ded5d619c06ba6a1d037/outputs/20261110T034047Z_full_seed42/external_metrics_python_check.csv).
+This is a different fit and holdout from Figure 1.
 
 **My contribution.** I was the team scribe and reporter: I recorded meeting decisions and
 actions, edited the video, and was assigned to deliver the seven-minute presentation. My
