@@ -5,7 +5,7 @@ permalink: /semester-project/reflection/
 
 # Semester Project Reflection
 
-[Hotel cancellation report](../) | [Peer review and response](../review/) | [Portfolio home](../../)
+[Hotel cancellation report](https://kelvin-chan-ka-wai.github.io/data-science-portfolio/semester-project/) | [Peer review and response](https://kelvin-chan-ka-wai.github.io/data-science-portfolio/semester-project/review/) | [Portfolio home](https://kelvin-chan-ka-wai.github.io/data-science-portfolio/)
 
 - **Live portfolio:** <https://kelvin-chan-ka-wai.github.io/data-science-portfolio/>
 - **Original team work:** [Pinned Team 04 archive](https://github.com/liuhaixiang-um/cisc7204-Class_D-Team_04/tree/7946a263891c786f1602ded5d619c06ba6a1d037)
